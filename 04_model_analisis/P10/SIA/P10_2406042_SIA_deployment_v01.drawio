@@ -1,0 +1,145 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="s9a7c2m1p4q8w3e6r0t5">
+    <mxGraphModel dx="1740" dy="1017" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yw8yHmSd-dvevJrHrBpo-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="600" width="1290" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=20;fillColor=#dae8fc;strokeColor=#6c8ebf;verticalAlign=top;align=center;fontSize=10;fontStyle=1;spacingTop=22;" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;&lt;br&gt;Perangkat Pengguna" vertex="1">
+          <mxGeometry height="415" width="310" x="50" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=20;fillColor=#dae8fc;strokeColor=#6c8ebf;verticalAlign=top;align=center;fontSize=10;fontStyle=1;spacingTop=22;" value="Server Aplikasi" vertex="1">
+          <mxGeometry height="485" width="375" x="482" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=20;fillColor=#dae8fc;strokeColor=#6c8ebf;verticalAlign=top;align=center;fontSize=10;fontStyle=1;spacingTop=22;" value="Server Basis Data" vertex="1">
+          <mxGeometry height="415" width="290" x="948" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffffff;strokeColor=#6c8ebf;verticalAlign=top;fontSize=10;fontStyle=1;spacingTop=8;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;br&gt;Lingkungan Eksekusi Aplikasi" vertex="1">
+          <mxGeometry height="380" width="315" x="503" y="167" as="geometry" />
+        </mxCell>
+        <mxCell id="p6" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Antarmuka Hasil Studi" vertex="1">
+          <mxGeometry height="75" width="205" x="135" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="p7" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Layanan Nilai" vertex="1">
+          <mxGeometry height="62" width="220" x="560" y="222" as="geometry" />
+        </mxCell>
+        <mxCell id="p8" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Layanan Mahasiswa" vertex="1">
+          <mxGeometry height="62" width="220" x="560" y="388" as="geometry" />
+        </mxCell>
+        <mxCell id="p9" parent="1" style="shape=note;size=14;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Basis Data SIA&lt;br&gt;(contoh keputusan desain)" vertex="1">
+          <mxGeometry height="75" width="170" x="1015" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="p10" parent="1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;Antarmuka Hasil Studi" vertex="1">
+          <mxGeometry height="58" width="205" x="135" y="327" as="geometry" />
+        </mxCell>
+        <mxCell id="p11" parent="1" style="shape=component;jettyWidth=8;jettyHeight=4;html=1;fillColor=#d5e8d4;strokeColor=#333;" value="" vertex="1">
+          <mxGeometry height="22" width="20" x="310" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="p12" parent="1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;Pengelola Nilai" vertex="1">
+          <mxGeometry height="52" width="220" x="560" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="p13" parent="1" style="shape=component;jettyWidth=8;jettyHeight=4;html=1;fillColor=#d5e8d4;strokeColor=#333;" value="" vertex="1">
+          <mxGeometry height="22" width="20" x="750" y="332" as="geometry" />
+        </mxCell>
+        <mxCell id="p14" parent="1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;fontStyle=1;align=center;verticalAlign=middle;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;Pengelola Mahasiswa" vertex="1">
+          <mxGeometry height="52" width="220" x="560" y="487" as="geometry" />
+        </mxCell>
+        <mxCell id="p15" parent="1" style="shape=component;jettyWidth=8;jettyHeight=4;html=1;fillColor=#d5e8d4;strokeColor=#333;" value="" vertex="1">
+          <mxGeometry height="22" width="20" x="750" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="p16" edge="1" parent="1" style="endArrow=open;endFill=0;endSize=8;dashed=1;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="135" y="247" as="sourcePoint" />
+            <mxPoint x="95" y="247" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p17" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="16" width="60" x="90" y="223" as="geometry" />
+        </mxCell>
+        <mxCell id="p18" edge="1" parent="1" style="endArrow=open;endFill=0;endSize=8;dashed=1;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="253" as="sourcePoint" />
+            <mxPoint x="510" y="253" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p19" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="16" width="60" x="505" y="229" as="geometry" />
+        </mxCell>
+        <mxCell id="p20" edge="1" parent="1" style="endArrow=open;endFill=0;endSize=8;dashed=1;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="419" as="sourcePoint" />
+            <mxPoint x="510" y="419" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p21" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="16" width="60" x="505" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="p22" edge="1" parent="1" style="endArrow=open;endFill=0;endSize=8;dashed=1;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1015" y="253" as="sourcePoint" />
+            <mxPoint x="958" y="253" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p23" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="16" width="60" x="955" y="229" as="geometry" />
+        </mxCell>
+        <mxCell id="p24" edge="1" parent="1" style="endArrow=open;endFill=0;endSize=8;dashed=1;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="237" y="285" as="sourcePoint" />
+            <mxPoint x="237" y="327" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p25" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="16" width="90" x="257" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="p26" edge="1" parent="1" style="endArrow=open;endFill=0;endSize=8;dashed=1;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="670" y="284" as="sourcePoint" />
+            <mxPoint x="670" y="324" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p27" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="16" width="90" x="690" y="296" as="geometry" />
+        </mxCell>
+        <mxCell id="p28" edge="1" parent="1" style="endArrow=open;endFill=0;endSize=8;dashed=1;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="670" y="450" as="sourcePoint" />
+            <mxPoint x="670" y="487" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p29" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="16" width="90" x="690" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="p30" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360" y="306" as="sourcePoint" />
+            <mxPoint x="482" y="306" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p31" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontStyle=1;" value="jalur komunikasi" vertex="1">
+          <mxGeometry height="18" width="100" x="385" y="286" as="geometry" />
+        </mxCell>
+        <mxCell id="p32" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="857" y="306" as="sourcePoint" />
+            <mxPoint x="948" y="306" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p33" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontStyle=1;" value="jalur komunikasi" vertex="1">
+          <mxGeometry height="18" width="100" x="855" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="p34" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=9;" value="Artifact antarmuka ditempatkan pada perangkat pemakai. Penempatan ini keputusan desain contoh; dokumen tidak menetapkan perangkatnya." vertex="1">
+          <mxGeometry height="50" width="255" x="98" y="403" as="geometry" />
+        </mxCell>
+        <mxCell id="p35" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=9;" value="Node dan artifact basis data adalah contoh keputusan desain. Dokumen tidak menetapkan penyimpanan persisten, sehingga artifact ini tidak memanifestasikan komponen Pertemuan 9 dan node ini tidak wajib digambar." vertex="1">
+          <mxGeometry height="70" width="242" x="985" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="yw8yHmSd-dvevJrHrBpo-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="600" y="370" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
