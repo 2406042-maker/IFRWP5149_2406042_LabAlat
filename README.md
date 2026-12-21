@@ -2,7 +2,7 @@
 
 ### Praktikum Analisis Desain Berorientasi Objek
 
-- 🌱 I'm currently learning **PERTEMUAN 7 ASSISMENT*
+- 🌱 I'm currently learning **Pertemua 7 Sequence Diagram: Interaksi Objek Berdasarkan Skenario dan Kandidat Class*
 
 - 📫 How to reach me **2406042@itg.ac.id**
 
