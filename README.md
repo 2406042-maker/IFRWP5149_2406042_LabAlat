@@ -2,7 +2,7 @@
 
 ### Praktikum Analisis Desain Berorientasi Objek
 
-- 🌱 I'm currently learning **Pertemua 8 Class Diagram: Dari Kandidat Class ke Model Statis*
+- 🌱 I'm currently learning **Pertemua 9 Component Diagram: Dari Class dan Package ke Komponen Perangkat Lunak*
 
 - 📫 How to reach me **2406042@itg.ac.id**
 
