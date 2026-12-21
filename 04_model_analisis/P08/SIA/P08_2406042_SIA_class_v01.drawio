@@ -1,0 +1,64 @@
+<mxfile host="65bd71144e">
+    <diagram name="Page-1" id="CDiRvoWUrE4yTmD2qb_O">
+        <mxGraphModel dx="1016" dy="665" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="600" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="pkg" parent="1" style="shape=folder;fontStyle=1;tabWidth=130;tabHeight=24;tabPosition=left;html=1;whiteSpace=wrap;verticalAlign=top;align=left;spacingLeft=10;fillColor=#ffffff;strokeColor=#666666;" value="Akademik" vertex="1">
+                    <mxGeometry height="490" width="760" x="40" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Mahasiswa" vertex="1">
+                    <mxGeometry height="150" width="240" x="90" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_attr" parent="mhs" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;whiteSpace=wrap;" value="- nim: String&lt;br&gt;- nama: String" vertex="1">
+                    <mxGeometry height="44" width="240" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_sep" parent="mhs" style="shape=line;strokeWidth=1;html=1;" value="" vertex="1">
+                    <mxGeometry height="4" width="240" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_method" parent="mhs" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;whiteSpace=wrap;" value="+ tambah(): void&lt;br&gt;+ ubah(): void&lt;br&gt;+ hapus(): void" vertex="1">
+                    <mxGeometry height="70" width="240" y="74" as="geometry"/>
+                </mxCell>
+                <mxCell id="mhs_resp" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Responsibility&lt;/b&gt;&lt;br&gt;Bertanggung jawab mengelola data identitas mahasiswa." vertex="1">
+                    <mxGeometry height="70" width="240" x="90" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="nilai" parent="1" style="swimlane;fontStyle=1;align=center;startSize=26;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Nilai Mata Kuliah" vertex="1">
+                    <mxGeometry height="150" width="260" x="500" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="nilai_attr" parent="nilai" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;whiteSpace=wrap;" value="- nilai: int&lt;br&gt;- statusPublikasi: StatusPublikasi" vertex="1">
+                    <mxGeometry height="44" width="260" y="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="nilai_sep" parent="nilai" style="shape=line;strokeWidth=1;html=1;" value="" vertex="1">
+                    <mxGeometry height="4" width="260" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="nilai_method" parent="nilai" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;whiteSpace=wrap;" value="+ inputNilai(nilai: int): void&lt;br&gt;+ publikasikan(): void" vertex="1">
+                    <mxGeometry height="70" width="260" y="74" as="geometry"/>
+                </mxCell>
+                <mxCell id="nilai_resp" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Responsibility&lt;/b&gt;&lt;br&gt;Bertanggung jawab mengelola data nilai akademik dan status publikasinya." vertex="1">
+                    <mxGeometry height="70" width="260" x="500" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="enum" parent="1" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=top;spacingTop=6;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;&lt;enumeration&gt;&gt;&lt;br&gt;&lt;b&gt;StatusPublikasi&lt;/b&gt;&lt;br&gt;Belum Terpublikasi&lt;br&gt;Terpublikasi" vertex="1">
+                    <mxGeometry height="90" width="260" x="280" y="400" as="geometry"/>
+                </mxCell>
+                <mxCell id="assoc" edge="1" parent="1" source="nilai" style="endArrow=none;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=1.5;" target="mhs" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="assoc_lbl" connectable="0" parent="assoc" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="nilai milik mahasiswa" vertex="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint y="-16" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="assoc_mult_src" connectable="0" parent="assoc" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;" value="0..*" vertex="1">
+                    <mxGeometry relative="1" x="-0.7" as="geometry">
+                        <mxPoint y="12" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="assoc_mult_tgt" connectable="0" parent="assoc" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontStyle=1;" value="1" vertex="1">
+                    <mxGeometry relative="1" x="0.7" as="geometry">
+                        <mxPoint y="12" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
